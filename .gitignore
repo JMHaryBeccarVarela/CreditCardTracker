@@ -1,0 +1,25 @@
+# Dependencias
+node_modules/
+
+# Build artifacts
+dist/
+*.local
+
+# Variables de entorno (NUNCA commitear claves de Supabase)
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Claude Code workspace
+.claude/
+
+# Logs
+*.log
+npm-debug.log*
